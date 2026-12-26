@@ -13,7 +13,7 @@
 <h2>Connect with me:</h2>
 
 <p>
-  <a href="www.linkedin.com/in/nimeshbisht">
+  <a href="https://www.linkedin.com/in/nimeshbisht/">
     <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://leetcode.com/u/nimeshbisht2000/">
