@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=f8f9fa&height=120&section=header&text=Hi%20there,%20I'm%20Nimesh👋&fontSize=40&fontColor=343a40&fontAlignY=55" width="100%" />
+</div>
 
-<!--
-**Archlight007/Archlight007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>I'm a Data Engineer and I like AI related stuff!!</h2>
 
-Here are some ideas to get you started:
+- 🔭 I work at Cognizant as a Data Engineer
+- 🌱 I’m currently trying to cope up with latest AI trends(P.s - It gets tiring sometimes...)
+- ⚡ Fun fact: I have given my most of the free time to "Game Development and 3d-modeling"
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+<h2>Connect with me:</h2>
+
+<p>
+  <a href="www.linkedin.com/in/nimeshbisht">
+    <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://leetcode.com/u/nimeshbisht2000/">
+    <img src="https://img.shields.io/badge/LEETCODE-EF4743?style=for-the-badge&logo=leetcode&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/iamnb007?gwpx=czlzcHFzZzc0NnBx">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+</p>
+
+<div align="left">
+  <img src="https://streak-stats.demolab.com?user=Archlight007&theme=iceberg&hide_border=false&border_radius=5" alt="GitHub Streak" />
+
+</div>
+
