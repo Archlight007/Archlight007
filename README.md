@@ -5,7 +5,7 @@
 <h2>I'm a Data Engineer and I like AI related stuff!!</h2>
 
 - 🔭 I work at Cognizant as a Data Engineer
-- 🌱 I’m currently trying to cope up with latest AI trends(P.s - It gets tiring sometimes...)
+- 🌱 I’m currently trying to cope up with latest AI trends(P.S - It gets tiring sometimes with every now and then a new model popping up...)
 - ⚡ Fun fact: I have given my most of the free time to "Game Development and 3d-modeling"
 
 
